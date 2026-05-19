@@ -22,7 +22,7 @@ def charger_mots():
             liste_de_mots = [normaliser(ligne) for ligne in f if ligne.strip()]
         return liste_de_mots
     else:
-        print(f"⚠️ Fichier '{fichier}' introuvable dans le dossier. Utilisation d'une liste de secours.")
+        print(f" Fichier '{fichier}' introuvable dans le dossier. Utilisation d'une liste de secours.")
         return ["python", "Classe", "aerospatiale", "universite"]
 
 
@@ -56,7 +56,7 @@ def jouer_pendu():
             indices_possibles = [let for let in "abcdefghijklmnopqrstuvwxyz" if
                                  let not in mot_secret and let not in lettres_trouvees]
             if indices_possibles:
-                print(f"💡 Indice : La lettre '{random.choice(indices_possibles).upper()}' n'est pas dans le mot.")
+                print(f" Indice : La lettre '{random.choice(indices_possibles).upper()}' n'est pas dans le mot.")
 
         # 2. Demander une lettre
         essai = normaliser(input("Entrez une lettre : "))
